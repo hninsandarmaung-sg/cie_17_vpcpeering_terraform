@@ -2,7 +2,7 @@
 VPC Peering with Terraform local and Remote testing
 
 #CIDR
-Backend NW : 192.168.0.0/16
+Backend NW : 192.168.0.0/16 \n
 Frondend NW : 10.0.0.0/16
 
 
