@@ -12,7 +12,7 @@ data "terraform_remote_state" "backend-network" {
   config = {
      organization = "hsdm-vcs-org"
 
-        workspaces {
+        workspaces = {
           name = "backend-network-ws"
         }
     }
