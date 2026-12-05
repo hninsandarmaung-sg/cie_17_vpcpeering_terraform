@@ -65,7 +65,7 @@ output "backend_private_subnet02_id" {
 output "backend_private_subnet03_id" {
   description = "The ID of the third backend private subnet"
   value       = aws_subnet.backend_private_subnet03.id
-}   
+}
 
 #############################################################
 # IGW and Route Table
