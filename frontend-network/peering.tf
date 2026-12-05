@@ -1,7 +1,7 @@
 resource "aws_vpc_peering_connection" "fevpc_peering_bevpc" {
   vpc_id = aws_vpc.frontend_vpc.id
 
-  peer_vpc_id = data.terraform_remote_state.backend-network.outputs.vpc_id  #aws_vpc.backend_vpc.id
+  peer_vpc_id = data.terraform_remote_state.backend-network.outputs.vpc_id #aws_vpc.backend_vpc.id
 
   auto_accept = true
 

@@ -9,11 +9,11 @@ terraform {
   }
 
   # Connect to HCP Terraform Cloud Org and Workspace
-    cloud {
-      organization = "hsdm-vcs-org"
+  cloud {
+    organization = "hsdm-vcs-org"
 
-      workspaces {
-        name = "frontend-network-ws"
-      }
+    workspaces {
+      name = "frontend-network-ws"
     }
+  }
 }
