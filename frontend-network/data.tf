@@ -7,13 +7,13 @@ data "terraform_remote_state" "backend-network" {
   # }
 
   # Remote Configuration for Terraform Cloud (HCP) backend
-   backend = "remote"
+  backend = "remote"
 
   config = {
-     organization = "hsdm-vcs-org"
+    organization = "hsdm-vcs-org"
 
-        workspaces = {
-          name = "backend-network-ws"
-        }
+    workspaces = {
+      name = "backend-network-ws"
     }
+  }
 }
